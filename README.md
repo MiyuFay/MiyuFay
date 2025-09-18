@@ -1,4 +1,4 @@
-¡Hola! Soy Miyu 👋
+¡Hola! Soy Miyu
 
 Aprendiendo programación con Python desde cero, mientras crío a mi peque.  
 Me interesa crear apps útiles, juegos educativos y automatizar tareas cotidianas.  
